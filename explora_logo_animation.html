@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interactive EXPLORA logo</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, sans-serif;
+      }
+
+      body {
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+        margin: 0;
+        padding: 0;
+      }
+
+      #logo {
+        display: block;
+        width: min(345px, calc(100vw - 24px));
+        height: auto;
+        aspect-ratio: 3 / 1;
+      }
+
+      #logo circle {
+        cursor: pointer;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+
+      #logo circle.is-hovered {
+        opacity: 0.3;
+        transform: scale(0.55);
+      }
+
+      button {
+        font: 12px Arial, sans-serif;
+        padding: 2px 6px;
+      }
+
+      #controls {
+        display: flex;
+        height: 28px;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #status {
+        margin: 0;
+        color: #627087;
+        font: 11px Arial, sans-serif;
+        text-align: center;
+      }
+
+      #sound-toggle {
+        display: grid;
+        width: 28px;
+        height: 28px;
+        padding: 4px;
+        place-items: center;
+        border: 0;
+        border-radius: 50%;
+        background: transparent;
+        color: #17243b;
+        cursor: pointer;
+      }
+
+      #sound-toggle:hover,
+      #sound-toggle:focus-visible {
+        background: #e4eeee;
+      }
+
+      #sound-toggle svg {
+        display: block;
+        width: 20px;
+        height: 20px;
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.8;
+      }
+    </style>
+  </head>
+  <body>
+    <svg id="logo" viewBox="0 0 300 100" role="img" aria-label="EXPLORA logo with staggered dot pulses">
+      <circle cx="63.447013" cy="71.524845" r="3.9540" fill="#aa0000" />
+      <circle cx="70.902603" cy="59.687856" r="3.9540" fill="#216778" />
+      <circle cx="77.023915" cy="46.988136" r="3.9540" fill="#677821" />
+      <circle cx="82.650806" cy="36.572242" r="3.9540" fill="#d35f5f" />
+      <circle cx="84.458221" cy="27.624269" r="3.9540" fill="#216778" />
+      <circle cx="95.754584" cy="6.000000" r="3.9540" fill="#216778" />
+      <circle cx="158.455928" cy="17.658663" r="3.9540" fill="#216778" />
+      <circle cx="161.929961" cy="45.970560" r="3.9540" fill="#216778" />
+      <circle cx="122.942808" cy="44.526023" r="3.9540" fill="#216778" />
+      <circle cx="210.129354" cy="56.184705" r="3.9540" fill="#216778" />
+      <circle cx="221.446990" cy="41.543353" r="3.9540" fill="#216778" />
+      <circle cx="219.413678" cy="31.352593" r="3.9540" fill="#216778" />
+      <circle cx="217.606209" cy="12.687571" r="3.9540" fill="#216778" />
+      <circle cx="252.399015" cy="77.335263" r="3.9540" fill="#216778" />
+      <circle cx="266.406478" cy="55.710975" r="3.9540" fill="#216778" />
+      <circle cx="274.292645" cy="55.462437" r="3.9540" fill="#216778" />
+      <circle cx="171.895412" cy="19.087584" r="3.9540" fill="#d35f5f" />
+      <circle cx="202.942266" cy="63.369353" r="3.9540" fill="#d35f5f" />
+      <circle cx="122.716878" cy="92.000000" r="3.9540" fill="#d35f5f" />
+      <circle cx="248.106375" cy="58.445088" r="3.9540" fill="#d35f5f" />
+      <circle cx="265.276848" cy="27.375712" r="3.9540" fill="#d35f5f" />
+      <circle cx="271.376854" cy="35.329474" r="3.9540" fill="#d35f5f" />
+      <circle cx="192.528347" cy="61.676296" r="3.9540" fill="#aa0000" />
+      <circle cx="222.103505" cy="50.739902" r="3.9540" fill="#aa0000" />
+      <circle cx="90.558253" cy="46.017330" r="3.9540" fill="#782121" />
+      <circle cx="110.235181" cy="63.392776" r="3.9540" fill="#782121" />
+      <circle cx="141.920695" cy="45.520215" r="3.9540" fill="#782121" />
+      <circle cx="167.019865" cy="53.628977" r="3.9540" fill="#782121" />
+      <circle cx="176.261573" cy="57.202320" r="3.9540" fill="#782121" />
+      <circle cx="200.661716" cy="38.312144" r="3.9540" fill="#782121" />
+      <circle cx="254.658273" cy="66.895946" r="3.9540" fill="#782121" />
+      <circle cx="292.000000" cy="72.115595" r="3.9540" fill="#782121" />
+      <circle cx="122.716878" cy="79.323684" r="3.9540" fill="#677821" />
+      <circle cx="120.909463" cy="55.710975" r="3.9540" fill="#677821" />
+      <circle cx="188.687600" cy="52.231209" r="3.9540" fill="#677821" />
+      <circle cx="238.843376" cy="22.653158" r="3.9540" fill="#677821" />
+      <circle cx="257.595320" cy="56.208109" r="3.9540" fill="#677821" />
+      <circle cx="282.263887" cy="54.988725" r="3.9540" fill="#677821" />
+      <circle cx="101.854617" cy="54.965322" r="3.9540" fill="#2c3647" />
+      <circle cx="74.743357" cy="28.867037" r="3.9540" fill="#9e5920" />
+      <circle cx="132.431743" cy="41.046238" r="3.9540" fill="#9e5920" />
+      <circle cx="208.795086" cy="45.023100" r="3.9540" fill="#9e6920" />
+      <circle cx="227.547013" cy="11.468187" r="3.9540" fill="#9e6920" />
+      <circle cx="66.857193" cy="23.173677" r="3.9540" fill="#626a5c" />
+      <circle cx="90.784182" cy="17.682086" r="3.9540" fill="#626a5c" />
+      <circle cx="122.490951" cy="67.890175" r="3.9540" fill="#626a5c" />
+      <circle cx="222.781311" cy="60.705490" r="3.9540" fill="#626a5c" />
+      <circle cx="131.485486" cy="67.369676" r="3.9540" fill="#7c7b7b" />
+      <circle cx="191.172771" cy="42.040449" r="3.9540" fill="#7c7b7b" />
+      <circle cx="239.069288" cy="52.479785" r="3.9540" fill="#7c7b7b" />
+      <circle cx="275.443565" cy="44.526004" r="3.9540" fill="#7c7b7b" />
+      <circle cx="286.535236" cy="62.919064" r="3.9540" fill="#5e5e5e" />
+      <circle cx="262.339784" cy="36.820819" r="3.9540" fill="#5e5e5e" />
+      <circle cx="230.032218" cy="36.323704" r="3.9540" fill="#5e5e5e" />
+      <circle cx="142.351263" cy="54.599726" r="3.9540" fill="#272727" />
+      <circle cx="260.532349" cy="47.011559" r="3.9540" fill="#272727" />
+      <circle cx="166.060456" cy="12.035552" r="3.9540" fill="#ac9393" />
+      <circle cx="234.324824" cy="44.277447" r="3.9540" fill="#ab7f61" />
+      <circle cx="157.326263" cy="37.317934" r="3.9540" fill="#ab7f61" />
+      <circle cx="156.358709" cy="27.352327" r="3.9540" fill="#7c7b7b" />
+      <circle cx="237.939658" cy="32.346823" r="3.9540" fill="#ab7f61" />
+      <circle cx="235.002594" cy="14.699415" r="3.9540" fill="#ab7f61" />
+      <circle cx="218.735873" cy="21.658967" r="3.9540" fill="#ab7f61" />
+      <circle cx="140.022714" cy="63.195026" r="3.9540" fill="#d35f5f" />
+      <circle cx="6.000000" cy="77.663474" r="3.9540" fill="#272727" />
+      <circle cx="45.828608" cy="84.780256" r="3.9540" fill="#aa0000" />
+      <circle cx="36.904703" cy="83.573373" r="3.9540" fill="#677821" />
+      <circle cx="31.387249" cy="75.699649" r="3.9540" fill="#626a5c" />
+      <circle cx="26.628785" cy="66.948561" r="3.9540" fill="#ac9393" />
+      <circle cx="29.946218" cy="55.418533" r="3.9540" fill="#d35f5f" />
+      <circle cx="37.939111" cy="50.457345" r="3.9540" fill="#677821" />
+      <circle cx="44.719556" cy="54.984302" r="3.9540" fill="#d35f5f" />
+      <circle cx="46.792083" cy="65.075870" r="3.9540" fill="#ab7f61" />
+      <circle cx="40.527675" cy="72.675729" r="3.9540" fill="#216778" />
+      <circle cx="24.651312" cy="80.843375" r="3.9540" fill="#ab7f61" />
+      <circle cx="14.674927" cy="80.850010" r="3.9540" fill="#d35f5f" />
+      <circle cx="55.594504" cy="80.794395" r="3.9540" fill="#782121" />
+      <circle cx="170.777232" cy="29.195787" r="3.9540" fill="#677821" />
+      <circle cx="167.283674" cy="37.560568" r="3.9540" fill="#d35f5f" />
+      <circle cx="153.515810" cy="51.350017" r="3.9540" fill="#ab7f61" />
+    </svg>
+    <div id="controls">
+      <button id="sound-toggle" type="button" aria-label="Turn sound off" title="Turn sound off" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 10v4h4l5 4V6l-5 4H4z"></path>
+          <path d="M16 9a5 5 0 0 1 0 6"></path>
+          <path d="M18.5 6.5a8.5 8.5 0 0 1 0 11"></path>
+        </svg>
+      </button>
+    </div>
+    <p id="status" role="status" aria-live="polite">Mouse over the dots to explore.</p>
+
+    <script src="explora_logo_animation.js" defer></script>
+  </body>
+</html>

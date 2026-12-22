@@ -1,6 +1,9 @@
-<html>
+<!doctype html>
+<html lang="en">
 	<!- ----------SOME GENERAL HTML SETTINGS  ------------------------ -!>
-	<head title="EXPLORA MSCA Doctoral network -home">
+	<head>
+		<meta charset="utf-8">
+		<title>EXPLORA | Home</title>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<!- ----------SOME Cascading Style sheets setups  - nice for some special effects  ------------------------ -!>
 		<style>
@@ -78,17 +81,22 @@ position: relative;
 left: -1rem;
 top: 1rem;
 }
+
+  .explora-logo-animation {
+    display: block;
+    width: 310px;
+    height: 145px;
+    border: 0;
+  }
 		</style>
+		<link rel="stylesheet" href="site.css?v=footerall20261221">
 	</head>
-	<body text="#222222" bgcolor="#ffffff" link="#0088AA" vlink="#0088AA" alink="#0088AA">
+	<body class="home-page" text="#222222" bgcolor="#ffffff" link="#0088AA" vlink="#0088AA" alink="#0088AA">
 		<!- ----------EXPLORA LOGO ------------------------ -!>
-		<table width="720" align="center" border="0">
+		<table id="top" width="720" align="center" border="0">
 			<tr>
-				<td width="60" align="left" valign="top">
-					<img src="im_logo_small.jpg" height="50" border="0" alt="EXPLORA logo" title="EXPLORA logo">
-				</td>
-				<td width="660" align="right" valign="bottom">
-					<a href="https://commission.europa.eu/index_en" target="_blank" rel="noopener noreferrer"><img src="im_ec_logo.jpg" height="40" border="0" alt="Logo of the European comission" title="Logo of the European comission"></a>
+				<td width="310" align="left" valign="top">
+					<iframe class="explora-logo-animation" src="explora_logo_animation.html" title="Interactive EXPLORA logo; hover over dots to make them shrink and fade" loading="eager"></iframe>
 				</td>
 			</tr>
 		</table>
@@ -98,7 +106,7 @@ top: 1rem;
 				<td width="720" align="center" valign="bottom">
 				<a href="#top"></a>
 					<font size="4" color="#0099AA" face="Arial">Perception of materials, objects and spaces through active EXPLORAtion</font><br>
-					<font size="1" color="#888888" face="Arial">An MSCA doctoral network funded by the HORIZON EUROPE framework - project lifetime 2026-2030</font>
+					<a class="eu-logo" href="https://commission.europa.eu/index_en" target="_blank" rel="noopener noreferrer"><img src="im_ec_logo_transparent.png" alt="Funded by the European Commission" title="European Commission"></a>
 				</td>
 				<td align="right" valign="bottom"></td>
 			</tr>
@@ -106,20 +114,24 @@ top: 1rem;
 		<!- ----------BANNER ------------------------ -!>
 		<table align="center" border="0">
 			<tr>
-				<td width="720" valign="top" align="center"><img src="im_banner_2.jpg" alt="Images showing exploration of materials, objects and spaces in the real world and in VR" title="Images showing exploration of materials, objects and spaces in the real world and VR" width="715" border="0"> <!--<hr noshade="noshade" size="1" width="100%">-->
+				<td width="720" valign="top" align="center">
+					<p class="home-msca-note">An MSCA doctoral network funded by the HORIZON EUROPE framework</p>
+					<figure class="scene-image scene-hero">
+						<img src="frame2.png" alt="Hands exploring colorful tactile objects of different materials">
+						<figcaption>Understanding the link between active exploration and its perceptual impact</figcaption>
+					</figure>
 				</td>
 			</tr>
 		</table>
 		<!- ----------NAVIGATION starts here ------------------------ -!>
-		<table width="720" align="center" border="0">
+		<table class="site-nav" width="720" align="center" border="0">
 			<tr>
 				<td bgcolor="#aaddff" align="center" valign="top" width="100"><font size="2" face="Arial" color="#000000"><b>Home</b></font></td>
-				<td bgcolor="#EEEEEE" align="center" valign="top" width="100"><font size="2" face="Arial" color="#000000"><a href="partners.html"><b>Consortium</b></a></font></td>
-				<td bgcolor="#EEEEEE" align="center" valign="top" width="100"><font size="2" face="Arial" color="#000000"><a href="dcs.html"><b>PhD Candidates</b></a></font></td>
-				<td bgcolor="#EEEEEE" align="center" valign="top" width="100"><font size="2" face="Arial" color="#000000"><a href="projects.html"><b>Projects</b></a></font></td>
+				<td bgcolor="#EEEEEE" align="center" valign="top" width="100"><font size="2" face="Arial" color="#000000"><a href="research.html"><b>Research</b></a></font></td>
 				<td bgcolor="#EEEEEE" align="center" valign="top" width="100"><font size="2" face="Arial" color="#000000"><a href="publications.html"><b>Publications</b></a></font>
 				</td>
 				<td bgcolor="#EEEEEE" align="center" valign="top" width="100"><font size="2" face="Arial" color="#000000"><a href="kits.html"><b>Explora kits</b></a></font></td>
+				<td class="nav-cta" align="center" valign="top" width="130"><font size="2" face="Arial"><a href="contact.html"><b>Get in touch</b></a></font></td>
 			</tr>
 		</table>
 		<!- ------------------------------ -!>
@@ -129,301 +141,136 @@ top: 1rem;
 		<!- -------------------------------- -!>
 		<!- ---------- CONTENT starts here ------------------------ -!>
 		<!- --------------------------NEWS text ------------------- -!>
-		<table width="720" align="center" border="0" cellpadding="0" >
+		<table class="home-timeline-panel" width="720" align="center" border="0" cellpadding="0">
 			<tr>
-				<td width="720" align="center"  bgcolor="#ffffff" valign="bottom">
-					<br>
-		<!-- <a href="projects.html"><font  size="3" class="fade" color="#0000AA" face="Arial"><b>1 doctoral position still open. Apply Now!</b></font></a> -->
+				<td width="720" align="left" bgcolor="#ffffff" valign="top">
+					<section class="home-timeline" aria-label="Project timeline">
+						<div class="timeline-scroll" role="region" aria-label="Project timeline; scroll horizontally for later milestones" tabindex="0">
+							<ol class="timeline-list">
+								<li class="complete"><time datetime="2026-02">Feb 2026</time><span>Project start</span></li>
+								<li class="complete"><time datetime="2026-03">Mar 2026</time><span>Network Meeting 1</span></li>
+								<li class="complete"><time datetime="2026-11">Nov 2026</time><span>Outreach Skills 1</span></li>
+								<li class="next"><a href="https://staff.utia.cas.cz/filip/conf/27EXPLORA/" target="_blank" rel="noopener noreferrer" aria-label="Network Meeting 2, April 2027 conference website"><time datetime="2027-04">Apr 2027</time><span>Network Meeting 2</span></a></li>
+								<li><time datetime="2027-10">Oct 2027</time><span>Network Meeting 3</span></li>
+								<li><time datetime="2028-03">Mar 2028</time><span>Network Meeting 4</span></li>
+								<li><time datetime="2028-09">Sep 2028</time><span>Network Meeting 5</span></li>
+								<li><time datetime="2029">2029</time><span>Network Meeting 6</span></li>
+								<li><time datetime="2030-01">Jan 2030</time><span>Project end</span></li>
+							</ol>
+						</div>
+					</section>
 				</td>
 			</tr>
 		</table>
 		<!- ---------------end NEWS--------------- -!>
-		<!- defines an anchor at this location named top -!>
-		<table width="720" align="center" border="0" cellpadding="0" >
+		<nav class="home-anchor-nav" aria-label="On this page">
+			<a href="#consortium">Consortium</a>
+			<a href="#events">All events</a>
+			<a href="research.html">Research</a>
+		</nav>
+		
+		<table class="content-panel consortium-panel" width="720" align="center" border="0" cellpadding="0">
 			<tr>
-				<td width="720" align="left"  bgcolor="#ffffff" valign="top">
+				<td width="720" align="left" bgcolor="#ffffff" valign="top">
 					<div class="circleblue"></div>
-					<b><font  size="3" face="Arial">Overview</font> &nbsp;&nbsp;
-						<font  size="2" face="Arial" color="#000000">&nbsp;&nbsp;<a href="#Events">Events</a>    &nbsp;&nbsp;<a href="#contact">Contact</a><br><br>
-						<!--&nbsp;&nbsp;<a href="#workshop1">Network Meeting 1</a>-->
-						</font></b>
+					<h2 id="consortium">Consortium</h2>
+					<h3>Beneficiaries</h3>
+					<div class="beneficiary-grid">
+						<section class="beneficiary-card"><a href="https://www.labri.fr/perso/barla/blog/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIpascal.png" alt="Pascal Barla"></a><h4><a href="https://www.labri.fr/perso/barla/blog/" target="_blank" rel="noopener noreferrer">Pascal Barla</a></h4><img class="beneficiary-logo" src="inria.png" alt="Inria"></section>
+						<section class="beneficiary-card"><a href="https://jbasset.github.io/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIjean.png" alt="Jean Basset"></a><h4><a href="https://jbasset.github.io/" target="_blank" rel="noopener noreferrer">Jean Basset</a></h4><img class="beneficiary-logo" src="inria.png" alt="Inria"></section>
+						<section class="beneficiary-card"><a href="https://uwaterloo.ca/architecture/profile/pbeesley" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIPhilip.jpg" alt="Philip Beesley"></a><h4><a href="https://uwaterloo.ca/architecture/profile/pbeesley" target="_blank" rel="noopener noreferrer">Philip Beesley</a></h4><img class="beneficiary-logo" src="uw.jpg" alt="University of Waterloo"></section>
+						<section class="beneficiary-card"><a href="https://www.unibo.it/sitoweb/annalisa.bosco2/en" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIannalisa.jpeg" alt="Analisa Bosco"></a><h4><a href="https://www.unibo.it/sitoweb/annalisa.bosco2/en" target="_blank" rel="noopener noreferrer">Analisa Bosco</a></h4><img class="beneficiary-logo" src="unibo.png" alt="University of Bologna"></section>
+						<section class="beneficiary-card"><a href="https://hboyaci.bilkent.edu.tr/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIhuseyin.jpg" alt="Hüseyin Boyaci"></a><h4><a href="https://hboyaci.bilkent.edu.tr/" target="_blank" rel="noopener noreferrer">Hüseyin Boyaci</a></h4><img class="beneficiary-logo" src="jlu.png" alt="Justus Liebig University Giessen"></section>
+						<section class="beneficiary-card"><a href="https://www.uni-bamberg.de/en/genpsy/claus-christian-carbon/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIclaus.jpg" alt="Claus-Christian Carbon"></a><h4><a href="https://www.uni-bamberg.de/en/genpsy/claus-christian-carbon/" target="_blank" rel="noopener noreferrer">Claus-Christian Carbon</a></h4><img class="beneficiary-logo" src="uniba.png" alt="University of Bamberg"></section>
+						<section class="beneficiary-card"><a href="https://massimilianodiluca.info/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PImassi.jpg" alt="Massimiliano di Luca"></a><h4><a href="https://massimilianodiluca.info/" target="_blank" rel="noopener noreferrer">Massimiliano di Luca</a></h4><img class="beneficiary-logo" src="ubirm.png" alt="University of Birmingham"></section>
+						<section class="beneficiary-card"><a href="http://www.doerschner.de/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIkatja.jpg" alt="Katja Doerschner"></a><h4><a href="http://www.doerschner.de/" target="_blank" rel="noopener noreferrer">Katja Doerschner</a></h4><img class="beneficiary-logo" src="jlu.png" alt="Justus Liebig University Giessen"></section>
+						<section class="beneficiary-card"><a href="http://sense.psy.metu.edu.tr/en/members-0" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIdicle.png" alt="Dicle Dovencioglu"></a><h4><a href="http://sense.psy.metu.edu.tr/en/members-0" target="_blank" rel="noopener noreferrer">Dicle Dovencioglu</a></h4><img class="beneficiary-logo" src="metu.jpg" alt="Middle East Technical University"></section>
+						<section class="beneficiary-card"><a href="https://sites.google.com/view/haplab-giessen/team" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIknut.jpg" alt="Knut Drewing"></a><h4><a href="https://sites.google.com/view/haplab-giessen/team" target="_blank" rel="noopener noreferrer">Knut Drewing</a></h4><img class="beneficiary-logo" src="jlu.png" alt="Justus Liebig University Giessen"></section>
+						<section class="beneficiary-card"><a href="https://www.unibo.it/sitoweb/patrizia.fattori/en" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIpattrizia.jpeg" alt="Patrizia Fattori"></a><h4><a href="https://www.unibo.it/sitoweb/patrizia.fattori/en" target="_blank" rel="noopener noreferrer">Patrizia Fattori</a></h4><img class="beneficiary-logo" src="unibo.png" alt="University of Bologna"></section>
+						<section class="beneficiary-card"><a href="https://utia.cas.cz/en/people/?pid=73" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIjiri.png" alt="Jiri Filip"></a><h4><a href="https://utia.cas.cz/en/people/?pid=73" target="_blank" rel="noopener noreferrer">Jiri Filip</a></h4><img class="beneficiary-logo" src="utias.png" alt="Institute of Information Theory and Automation"></section>
+						<section class="beneficiary-card"><a href="https://www.allpsych.uni-giessen.de/fleminglab/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIroland.png" alt="Roland Fleming"></a><h4><a href="https://www.allpsych.uni-giessen.de/fleminglab/" target="_blank" rel="noopener noreferrer">Roland Fleming</a></h4><img class="beneficiary-logo" src="jlu.png" alt="Justus Liebig University Giessen"></section>
+						<section class="beneficiary-card"><a href="http://www.doerschner.de/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIkarl.jpeg" alt="Karl Gegenfurtner"></a><h4><a href="http://www.doerschner.de/" target="_blank" rel="noopener noreferrer">Karl Gegenfurtner</a></h4><img class="beneficiary-logo" src="jlu.png" alt="Justus Liebig University Giessen"></section>
+						<section class="beneficiary-card"><a href="https://uwaterloo.ca/knowledge-integration/profiles/rob-gorbet" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIrob.jpg" alt="Rob Gorbet"></a><h4><a href="https://uwaterloo.ca/knowledge-integration/profiles/rob-gorbet" target="_blank" rel="noopener noreferrer">Rob Gorbet</a></h4><img class="beneficiary-logo" src="uw.jpg" alt="University of Waterloo"></section>
+						<section class="beneficiary-card"><a href="https://utia.cas.cz/en/people/?pid=77" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PImichal.png" alt="Michal Haindl"></a><h4><a href="https://utia.cas.cz/en/people/?pid=77" target="_blank" rel="noopener noreferrer">Michal Haindl</a></h4><img class="beneficiary-logo" src="utias.png" alt="Institute of Information Theory and Automation"></section>
+						<section class="beneficiary-card"><a href="https://www.tudelft.nl/en/ide/about-ide/people/huisman-g" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIgijs.png" alt="Guis Huisman"></a><h4><a href="https://www.tudelft.nl/en/ide/about-ide/people/huisman-g" target="_blank" rel="noopener noreferrer">Guis Huisman</a></h4><img class="beneficiary-logo" src="delft.png" alt="Delft University of Technology"></section>
+						<section class="beneficiary-card"><a href="https://clement-moulin-frier.github.io/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIclement.jpg" alt="Clement Moulin-Frier"></a><h4><a href="https://clement-moulin-frier.github.io/" target="_blank" rel="noopener noreferrer">Clement Moulin-Frier</a></h4><img class="beneficiary-logo" src="inria.png" alt="Inria"></section>
+						<section class="beneficiary-card"><a href="https://www.mv.helsinki.fi/home/molkkone/" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PImaria.png" alt="Maria Olkkonen"></a><h4><a href="https://www.mv.helsinki.fi/home/molkkone/" target="_blank" rel="noopener noreferrer">Maria Olkkonen</a></h4><img class="beneficiary-logo" src="uhels.jpg" alt="University of Helsinki"></section>
+						<section class="beneficiary-card"><a href="https://www.ias.tu-darmstadt.de/Team/JanPeters" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIjan.jpg" alt="Jan Peters"></a><h4><a href="https://www.ias.tu-darmstadt.de/Team/JanPeters" target="_blank" rel="noopener noreferrer">Jan Peters</a></h4><img class="beneficiary-logo" src="tuda.png" alt="Technical University of Darmstadt"></section>
+						<section class="beneficiary-card"><a href="https://www.tudelft.nl/en/ide/about-ide/people/pont-sc" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIsylvia.jpg" alt="Sylvia Pont"></a><h4><a href="https://www.tudelft.nl/en/ide/about-ide/people/pont-sc" target="_blank" rel="noopener noreferrer">Sylvia Pont</a></h4><img class="beneficiary-logo" src="delft.png" alt="Delft University of Technology"></section>
+						<section class="beneficiary-card"><a href="https://www.pmb.ox.ac.uk/person/professor-hannah-smithson" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIhannah.jpg" alt="Hannah Smithson"></a><h4><a href="https://www.pmb.ox.ac.uk/person/professor-hannah-smithson" target="_blank" rel="noopener noreferrer">Hannah Smithson</a></h4><img class="beneficiary-logo" src="uoxf.png" alt="University of Oxford"></section>
+						<section class="beneficiary-card"><a href="https://cs.uwaterloo.ca/contacts/daniel-vogel" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIdan.avif" alt="Dan Vogel"></a><h4><a href="https://cs.uwaterloo.ca/contacts/daniel-vogel" target="_blank" rel="noopener noreferrer">Dan Vogel</a></h4><img class="beneficiary-logo" src="uw.jpg" alt="University of Waterloo"></section>
+						<section class="beneficiary-card"><a href="https://www.tudelft.nl/en/ide/about-ide/people/wijntjes-mwa" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PImaarten.jpg" alt="Maarten Wijntjes"></a><h4><a href="https://www.tudelft.nl/en/ide/about-ide/people/wijntjes-mwa" target="_blank" rel="noopener noreferrer">Maarten Wijntjes</a></h4><img class="beneficiary-logo" src="delft.png" alt="Delft University of Technology"></section>
+						<section class="beneficiary-card"><a href="https://www.birmingham.ac.uk/research/centres-institutes/active-touch" target="_blank" rel="noopener noreferrer"><img class="beneficiary-person" src="PIalan.png" alt="Alan Wing"></a><h4><a href="https://www.birmingham.ac.uk/research/centres-institutes/active-touch" target="_blank" rel="noopener noreferrer">Alan Wing</a></h4><img class="beneficiary-logo" src="ubirm.png" alt="University of Birmingham"></section>
+					</div>
+					
+					<h3>Associated partners</h3>
+					<div class="associated-partner-grid">
+						<section class="associated-partner-card"><img class="associated-partner-person" src="APJules.jpg" alt="Jules Dudok"><h4>Jules Dudok</h4><a href="https://www.tudelft.nl/en/tu-delft-science-centre" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="sc.jpeg" alt="TU Delft Science Centre"></a></section>
+						<section class="associated-partner-card"><img class="associated-partner-person" src="APJohn.png" alt="John Jaspers"><h4>John Jaspers</h4><a href="https://www.lichtkunst-unna.de/en/" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="unna.png" alt="Lichtkunst Unna"></a></section>
+						<section class="associated-partner-card"><img class="associated-partner-person" src="APHenrik.jpg" alt="Henrik Wann Jensen"><h4>Henrik Wann Jensen</h4><a href="https://www.keyshot.com/" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="keyshot.jpg" alt="KeyShot"></a></section>
+						<section class="associated-partner-card"><img class="associated-partner-person" src="APKasboek.png" alt="studio KASBOEK"><h4>studio KASBOEK</h4><a href="https://kasboek.org/" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="kasboek.png" alt="KASBOEK"></a></section>
+						<section class="associated-partner-card"><img class="associated-partner-person associated-partner-person-frank" src="APFrank.png" alt="Frank J. Maile"><h4>Frank J. Maile</h4><a href="https://www.schlenk.com/" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="schlenk.png" alt="SCHLENK"></a></section>
+						<section class="associated-partner-card"><img class="associated-partner-person" src="APFredrik.jpg" alt="Fredrik Müller"><h4>Fredrik Müller</h4><a href="https://www.qualisys.com/" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="qualisys.png" alt="Qualisys"></a></section>
+						<section class="associated-partner-card"><img class="associated-partner-person" src="APShinya.png" alt="Shin'ya Nishida"><h4>Shin'ya Nishida</h4><a href="https://www.kyoto-u.ac.jp/en" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="ukyoto.png" alt="Kyoto University"></a></section>
+						<section class="associated-partner-card"><img class="associated-partner-person" src="APTim.jpg" alt="Tim Otto Roth"><h4>Tim Otto Roth</h4><a href="https://www.imachination.net/" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="imachin.png" alt="iMachination"></a></section>
+						<section class="associated-partner-card"><img class="associated-partner-person" src="APMasa.jpg" alt="Masataka Sawayama"><h4>Masataka Sawayama</h4><a href="https://www.global.hokudai.ac.jp/" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="uhokk.png" alt="Hokkaido University"></a></section>
+						<section class="associated-partner-card"><img class="associated-partner-person associated-partner-person-radomir" src="APRadomir.png" alt="Radomir Vavra"><h4>Radomir Vavra</h4><a href="https://www.sighttex.com/" target="_blank" rel="noopener noreferrer"><img class="associated-partner-logo" src="sighttexs.jpg" alt="SightTex"></a></section>
+					</div>
+					<h3>International Advisory Board</h3>
+					<div class="advisory-grid">
+						<section class="advisory-card"><img src="IBKaren.jpg" alt="Karen Adolph"><h4>Karen Adolph</h4><p>New York University</p></section>
+						<section class="advisory-card"><img src="IBEd.jpg" alt="Ed Colgate"><h4>Ed Colgate</h4><p>Northwestern University</p></section>
+						<section class="advisory-card"><img src="IBanya.png" alt="Anya Hurlbert"><h4>Anya Hurlbert</h4><p>Newcastle University</p></section>
+						<section class="advisory-card"><img src="IBBobby.jpg" alt="Roberta Klatzky"><h4>Roberta Klatzky</h4><p>Carnegie Mellon University</p></section>
+						<section class="advisory-card"><img src="IBAndrew.jpg" alt="Andrew Welchman"><h4>Andrew Welchman</h4><p>University of Birmingham</p></section>
+					</div>
+					<a href="#top"> back to top</a>
 				</td>
 			</tr>
-		</table>
-		<!- OVERVIEW text -!>
-		<table width="720" align="center" border="0" cellpadding="0" >
-			<tr>
-				<td width="720" align="left"  bgcolor="#ffffff" valign="top">
-					<p align="justify">
-						<font  size="2" face="Arial" color="#000000">
-							
-							Exploratory behavior is at the core of what it means to be human. Being confronted with novel terrain, materials, tools, or artistic creations, humans instinctively explore the unknown in order to acquire information about it, to make sense of it, to act on it, and to appreciate what is in front of them. This involves dynamic engagement like walking, observing, handling objects, and manipulating them to witness changes in sight, touch, or sound. The relationship between perceptual experiences and the dynamic structures of the multi-sensorial information generated by active exploration is complex and still not well understood. Through a cross-sectoral, multi-disciplinary research and training programme, EXPLORA aims to uncover links between perceptual impacts and active exploration systematically, quantitatively, and empirically. We will create impact through transfer between science, engineering, design, arts and industry and by connecting multiple levels of STEAM education from middle schools to doctoral education. Understanding active exploration has the potential to advance the development of multi-sensory interactive technologies and the innovative design of immersive systems, as well as the modeling of intelligent adaptive behavior, thereby affecting nearly every facet of our life, including healthcare, education, mobility, AI, robotics and culture. Check out our <a href="partners.html">consortium</a>, <a href="projects.html">projects</a>, and the <a href="kits.html">EXPLORAkits</a>! <br>
-							
-							
-						</font>
-						
-					</p>
-				</td>
-			</tr>
-		</table>
-		<!- Timeline text -!>
-		<table width="720" align="center" border="0" cellpadding="0" >
-			<tr>
-				<td width="720" align="left"  bgcolor="#ffffff" valign="top">
-					<div class="circlegreen"></div>
-					<font  size="3" face="Arial"><a name="timeline"><b>Timeline</b></a></font>
-					<br>
-					<font  size="1" face="Arial" color="#000000">
-						Mouse over the timeline for more information. Links to upcoming meetings will become active soon.
-					</font>
-					<br>
-					<br>
-				</td>
-			</tr>
-		</table>
-		<!- text for timeline e.g. dates -!>
-		<table width="720" align="center" border="0" cellpadding="0" >
-			<tr>
-				<td width="35" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>...</b> <br>
-					</font>
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>Start</b> <br>02/2026
-					</font>
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>Network Meeting 1</b> <br>03/2026
-					</font>
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>Outreach skills 1</b> <br>11/2026
-					</font>
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>Network Meeting 2</b> <br>04/2027
-					</font>
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>Network Meeting 3</b> <br>10/2027
-					</font>
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>Network Meeting 4</b> <br>03/2028
-					</font>
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>Network Meeting 5</b> <br>09/2028
-					</font>
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>Network Meeting 6</b> <br>2029
-					</font>
-				</td>
-				<td width="35" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial" color="#000000">
-						<b>End</b> <br>01/<br>2030
-					</font>
-				</td>
-			</tr>
-			<!- image segments for timeline. Can be updated depending on progress -!>
-			<tr>
-				<td width="35" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tstart.jpg" width="35" border="0" alt="Preparations and signing of grant agreement" title="Preparations and signing of grant agreement">
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tseg_generic_f.png" width="70" border="0" alt="Official start of EXPLORA" title="Official start of EXPLORA">
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tseg_generic_h.jpg" width="70" border="0" alt="Network meeting 1 at JLU (virtual, 2days)" title="Network meeting 1 at JLU (virtual, 2days)">
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tseg_generic.jpg" width="70" border="0" alt="Outreach skill courses 1 at DELFT (just Doctoral Candidates) (hybrid, 2 days)" title="Outreach skill courses 1 at DELFT (just Doctoral Candidates) (open+hybrid, 2 days)">
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tseg_generic.jpg" width="70" border="0" alt="Network meeting 2 at UTIA: Foraging for information:
-Dynamics of exploratory movements and perception (open+hybrid, 3.5 days)" title="Network meeting 2 at UTIA: Foraging for information:
-Dynamics of exploratory movements and perception (open+hybrid, 3.5 days)">
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tseg_generic.jpg" width="70" border="0" alt="Network meeting 3 at DELFT: Natural exploratory behavior:
-environmental factors and individual differences (open+hybrid, 4 days)" title="Network meeting 3 at DELFT: Natural exploratory behavior:
-environmental factors and individual differences (open+hybrid, 4 days)">
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tseg_generic.jpg" width="70" border="0" alt="Network meeting 4 at UNIBA: Modeling exploratory behavior
-(open+hybrid 3.5 days)" title="Network meeting 4 at UNIBA: Modeling exploratory behavior
-(open+hybrid 3.5 days)">
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tseg_generic.jpg" width="70" border="0" alt="Network meeting 5 at UNIBO: Neural processes and
-mechanisms in active exploration (open/hybrid 3.5 days)" title="Network meeting 5 at UNIBO: Neural processes and
-mechanisms in active exploration (open/hybrid 3.5 days)">
-				</td>
-				<td width="70" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tseg_generic.jpg" width="70" border="0" alt="Final network meeting at JLU (open, 3.5 days)" title="Final network at JLU (open, 3.5 days)">
-				</td>
-				<td width="35" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="im_tend.jpg" width="35" border="0" alt="EXPLORA ends but EXPLORA kits will live on!" title="EXPLORA ends but EXPLORA kits will live on!">
-				</td>
-			</tr>
-		</table>
-		<table width="720" align="center" border="0" cellpadding="0" >
-			<tr>
-				<td width="720" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial"><a href="#top"> Go back to top</a></font>
-					<br>
-					<br>
-				</td>
-			</tr>
+			
 		</table>
 		<!- Events text -!>
-		<table width="720" align="center" border="0" cellpadding="0" >
+		<table id="events" class="content-panel" width="720" align="center" border="0" cellpadding="0">
 			<tr>
 				<td width="720" align="left"  bgcolor="#ffffff" valign="top">
-					<div class="circleorange"></div>
-					<font  size="3" face="Arial"><a name="events"><b>Events</b></a></font>
-					<br>
-					<font  size="2" face="Arial" color="#000000">
+					<h2>All events</h2>
+					
+					<font  size="2" face="Arial" color="000000">
 						<ul>
 							<li>[31 July 2025] Grant agreement signed</li>
-								<br>
-							<li> We are hiring: Click <a href="projects.html"><b>here</b></a> for available positions
-								<br>
+								
+							<li> We are hiring: Click <a href="research.html#projects"><b>here</b></a> for available positions
+								
 							<li>[01 February 2026] <b>EXPLORA starts!</b><img src="party.png" width="25" border="0" alt="EXPLORA starts" title="EXPLORA starts"></li>
-								<br>
+								
 							<li>[24-25 March 2026] Network Meeting 1 (JLU, Giessen, online)</li>
-								<br>
-							<li><font  size="4" face="Arial" color="#FF0000"><b>UPCOMING</b></font> [03-05 November 2026] Outreach and Skills Meeting 1 (TU Delft, Delft, Netherlands) 
+								
+							<li>[03-05 November 2026] Outreach and Skills Meeting 1 (TU Delft, Delft, Netherlands)
 								<ul><li>Focus group: all Doctoral Candidates!</li></ul>
-								<br>
-							<li>[12-15 April 2027] Network Meeting 2:  (Institute of Information Theory and Automation, Prague, Czech Republic)</li>
+					
+							<li><font size="4" face="Arial" color="#0088AA"><b>UPCOMING</b></font> [12-15 April 2027] Network Meeting 2: (Institute of Information Theory and Automation, Prague, Czech Republic)</li>
 							<ul><li><b>Foraging for information: Dynamics of exploratory movements and perception</b></li></ul>
-							<br>	
-						<li>[25-28 October 2027] Network Meeting 3:  (JLU, Giessen, Germany)</li>
+								
+						<li>[25-28 October 2027] Network Meeting 3: (JLU, Giessen, Germany)</li>
 						<ul><li><b>Natural exploratory behavior: environmental factors and individual differences</b></li></ul>
-						<br>	
+							
 					<li>[20-22 March 2028] Network Meeting 4:  (University of Bamberg, Bamberg, Germany)</li>
 					<ul><li><b>Modeling exploratory behavior</b></li></ul>	
-								<br>
+								
 					<li>[18-21 September 2028] Network Meeting 5:  (University of Bologna, Bologna, Italy)</li>
 			<ul><li><b>Neural Processes and mechanisms in  active exploration</b></li></ul>
-								<br>
+								
 			<li>March/April (tentativ) 2029] Network Meeting 6 (TU Delft, Delft, Netherlands)</li>
 						</ul>
-						<a href="#top"> Go back to top</a>
+						<a href="#top"> back to top</a>
 					</font>
-					<br>
-					<br>
-				</td>
-			</tr>
-		</table>
-		
-	<!- WORKSHOP 1 text -!>	
-		<!--
-			<table width="720" align="center" border="0" cellpadding="0" >
-			<tr>
-				<td width="720" align="left"  bgcolor="#ffffff" valign="top">
-					<img src="transim.png" height="40" border="0" alt="workshop1" title="workshop1"><font  size="5" face="Arial"><a name="workshop1"><b>Network Meeting 1</b></a></font>
-				</td>
-				</tr>
-				<tr>
-					<td width="720" align="center"  bgcolor="#ffffff" valign="top">
-						<img src="workshop1.png" width="500" border="0" alt="Network Meeting 1" title="Network Meeting 1">
-				</td>
-			</tr>
-		</table>
-
-	   	<table width="720" align="center" border="0" cellpadding="0" >
-			<tr>
-				<td width="720" align="left"  bgcolor="#ffffff" valign="top">
-					<font  size="2" face="Arial"><a href="#top"> Go back to top</a></font>
-					<br>
+					
+					
 					
 				</td>
 			</tr>
 		</table>
--->
-		<!- Contact text -!>	
-		<table width="720" align="center" border="0" cellpadding="0" >
-			<tr>
-				<td width="720" align="left"  bgcolor="#ffffff" valign="top">
-					<div class="circlerose"></div>
-					<font  size="3" face="Arial"><a name="contact"><b>Contact</b></a></font>
-					<br>
 
-					
-				</td>
-			</tr>
-		</table>
-				<table width="720" align="center" border="0" cellpadding="0" >
-							<tr>
-						<td width="360" align="left"  bgcolor="#ffffff" valign="top">
-												<font  size="2" face="Arial" color="#000000">
-							
-							For questions about EXPLORA:<br>
-							<br>
-							<b>Katja Doerschner</b><br>
-							Professor of Psychology & Visual Neurosciences<br>
-							EXPLORA coordinator<br>
-Justus-Liebig-University Giessen, Germany<br> 
-
-+49 641 99 26111<br>
-<font  size="2" face="Arial" color="#0000ff">katja[dot]doerschner[at]psychol[dot]uni-giessen[dot]de</font>
-	</td>
-<td width="360" align="left"  bgcolor="#ffffff" valign="top">
-							<font  size="2" face="Arial" color="#000000">
-							For questions about EXPLORAkits:<br>
-							<br>
-							<b>Sylvia Pont</b>
-<br>
-Professor of Perceptual Intelligence<br>
-EXPLORA co-coordinator<br>
-Delft University of Technology, Netherlands<br> 
-
-+31 15 27 81791<br>
-<font  size="2" face="Arial" color="#0000ff">S[dot]C[dot]Pont[at]tudelft[dot]nl</font>
-									</td>
-			</tr>
-					<tr>
-						<td width="360" align="left"  bgcolor="#ffffff" valign="top">
-												<font  size="2" face="Arial" color="#000000">
-							<br>
-							<br>
-							Scientific Coordination Support:<br>
-							<br>
-							<b>Alexandra C. Schmid, Ph.D.</b><br>
-							
-Justus-Liebig-University Giessen, Germany<br> 
-
-+49 641 99 26106<br>
-<font  size="2" face="Arial" color="#0000ff">alexandra[dot]schmid[at]uni-giessen[dot]de</font>
-<font  size="2" face="Arial" color="#0000ff"></font>
-	</td>
-						<td>
-						</td>
-					</tr>
-		</table>
-				<table width="720" align="center" border="0" cellpadding="0" >
-			<tr>
-				<td width="720" align="left"  bgcolor="#ffffff" valign="top">
-				<br>
-			
-					<font  size="2" face="Arial"><a href="#top"> Go back to top</a></font>
-					<br>
-					<br>
-				</td>
-			</tr>
-		</table>
 		<!- content cell -!>
 		<!- ----------content ends here------------------------ -!>
 		<!- ------------------------------ -!>
@@ -432,17 +279,13 @@ Justus-Liebig-University Giessen, Germany<br>
 		<!- -------------------------------- -!>
 		<!- -------------------------------- -!>
 		<!- ----------footer starts here------------------------ -!>
-		<table width="720" align="center" border="0">
+				<table class="site-footer contact-footer" width="720" align="center" border="0">
 			<tr>
-				<td width="720" align="center" bgcolor="#DDDDDD" valign="top">
-				</td>
-			</tr>
-		</table>
-		<table width="720" align="center" border="0">
-			<tr>
-				<td width="300" align="right" valign="top">
-					<p><font size="1" face="Arial" color="#777777">-7-2025-</font></p>
-					<p><br></p>
+				<td align="center" valign="top">
+					<div class="contact-footer-brand">
+						<img src="logo_cheer.svg" alt="EXPLORA">
+					</div>
+					<p class="contact-footer-year">2026</p>
 				</td>
 			</tr>
 		</table>
